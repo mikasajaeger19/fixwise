@@ -4,7 +4,7 @@ import App from "./App.tsx";
 import "./index.css";
 
 createRoot(document.getElementById("root")!).render(
-  <BrowserRouter>
+  <BrowserRouter basename='https://mikasajaeger19.github.io/fixwise/'>
     <App />
   </BrowserRouter>
 );
